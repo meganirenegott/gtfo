@@ -58,6 +58,30 @@ const MexicoOverview = () => {
           </ul>
         </div>
       </div>
+
+      <div className="bg-gray-50 border border-gray-200 p-3 rounded">
+        <h4 className="font-bold text-sm mb-2">📄 Official Resources</h4>
+        <div className="space-y-1 text-xs">
+          <p>
+            <a href="https://www.gob.mx/inm" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              INM — Instituto Nacional de Migración ↗
+            </a>
+            <span className="text-gray-500"> — Mexico's immigration authority</span>
+          </p>
+          <p>
+            <a href="https://www.gob.mx/sre/acciones-y-programas/visa-de-residencia-temporal" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              SRE — Temporary Residency Visa Info ↗
+            </a>
+            <span className="text-gray-500"> — Official visa requirements</span>
+          </p>
+          <p>
+            <a href="https://mx.usembassy.gov/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              U.S. Embassy in Mexico ↗
+            </a>
+            <span className="text-gray-500"> — Info for U.S. citizens abroad</span>
+          </p>
+        </div>
+      </div>
     </div>
   );
 };

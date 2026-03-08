@@ -57,6 +57,30 @@ const UruguayOverview = () => {
         <strong>Passport Benefits:</strong> Uruguayan passport = visa-free access to 150+ countries 
         (Schengen, UK, Japan)
       </div>
+
+      <div className="bg-gray-50 border border-gray-200 p-3 rounded">
+        <h4 className="font-bold text-sm mb-2">📄 Official Resources</h4>
+        <div className="space-y-1 text-xs">
+          <p>
+            <a href="https://migracion.minterior.gub.uy/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              Migraciones Uruguay ↗
+            </a>
+            <span className="text-gray-500"> — National immigration authority</span>
+          </p>
+          <p>
+            <a href="https://www.gub.uy/tramites/residencia-legal-permanente" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              Residency Application Info ↗
+            </a>
+            <span className="text-gray-500"> — Permanent residency process</span>
+          </p>
+          <p>
+            <a href="https://uy.usembassy.gov/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              U.S. Embassy in Uruguay ↗
+            </a>
+            <span className="text-gray-500"> — Info for U.S. citizens abroad</span>
+          </p>
+        </div>
+      </div>
     </div>
   );
 };

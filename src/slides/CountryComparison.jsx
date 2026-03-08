@@ -62,6 +62,24 @@ const CountryComparison = () => {
               <td className="border border-gray-300 p-2 text-center">3-5 years</td>
               <td className="border border-gray-300 p-2 text-center">3-5 years</td>
             </tr>
+            <tr className="bg-gray-50">
+              <td className="border border-gray-300 p-2 font-bold">Official Info</td>
+              <td className="border border-gray-300 p-2 text-center">
+                <a href="https://www.gob.mx/inm" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline text-xs font-medium">
+                  INM ↗
+                </a>
+              </td>
+              <td className="border border-gray-300 p-2 text-center">
+                <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline text-xs font-medium">
+                  IRCC ↗
+                </a>
+              </td>
+              <td className="border border-gray-300 p-2 text-center">
+                <a href="https://migracion.minterior.gub.uy/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline text-xs font-medium">
+                  Migraciones ↗
+                </a>
+              </td>
+            </tr>
           </tbody>
         </table>
       </div>

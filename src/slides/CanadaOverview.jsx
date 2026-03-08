@@ -52,6 +52,30 @@ const CanadaOverview = () => {
         <strong>Best Cities:</strong> Toronto (largest LGBTQ+ community), Vancouver (progressive, expensive), 
         Montreal (French required), Ottawa (government jobs)
       </div>
+
+      <div className="bg-gray-50 border border-gray-200 p-3 rounded">
+        <h4 className="font-bold text-sm mb-2">📄 Official Resources</h4>
+        <div className="space-y-1 text-xs">
+          <p>
+            <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              IRCC — Work in Canada ↗
+            </a>
+            <span className="text-gray-500"> — Work permits & eligibility</span>
+          </p>
+          <p>
+            <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              Express Entry — Permanent Residence ↗
+            </a>
+            <span className="text-gray-500"> — Points-based immigration</span>
+          </p>
+          <p>
+            <a href="https://ca.usembassy.gov/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+              U.S. Embassy in Canada ↗
+            </a>
+            <span className="text-gray-500"> — Info for U.S. citizens abroad</span>
+          </p>
+        </div>
+      </div>
     </div>
   );
 };

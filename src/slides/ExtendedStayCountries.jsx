@@ -90,6 +90,15 @@ const ExtendedStayCountries = () => {
           For employment, you'll need a separate work visa/permit in these countries.
         </p>
       </div>
+
+      <div className="bg-gray-50 border border-gray-200 p-3 rounded text-center">
+        <p className="text-xs text-gray-700">
+          📄 Verify entry requirements for any country:{" "}
+          <a href="https://travel.state.gov/content/travel/en/international-travel.html" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline font-medium">
+            U.S. State Department — International Travel ↗
+          </a>
+        </p>
+      </div>
     </div>
   );
 };
